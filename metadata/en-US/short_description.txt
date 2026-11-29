@@ -1,0 +1,1 @@
+Customisable home-screen widget for RSS and Atom feeds

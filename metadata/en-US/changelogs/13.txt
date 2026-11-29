@@ -1,0 +1,1 @@
+Customisable RSS and Atom home-screen widget with OPML import and export, per-widget feed selections, automatic refresh, read indicators, post filters, thumbnail positioning and diagnostic log sharing.

@@ -1,0 +1,23 @@
+Read your favourite RSS and Atom feeds straight from your Android home screen.
+
+RSS Widget NG combines headlines, summaries and optional thumbnails in a resizable, scrolling widget. Tap any story to open it in the built-in browser or your default browser.
+
+Features
+• Customise the widget title, fonts, text sizes and background opacity
+• Follow the system light and dark themes
+• Place thumbnails on the left, right or above the text, or hide them
+• Add, edit and remove feeds, and import or export OPML feed lists
+• Choose different feeds for each widget
+• See publication dates and read indicators, and optionally hide read stories
+• Limit post count or age and sort by date or feed provider
+• Refresh manually or automatically with Wi-Fi and roaming controls
+• Check feed health and share an optional diagnostic log
+• Back up feed lists and preferences with Android Auto Backup
+
+Requires Android 12 or later and a launcher that supports home-screen widgets. Automatic refresh has a minimum interval of 15 minutes and is subject to Android background scheduling.
+
+Add RSS or Atom feed URLs in Settings, or import an OPML list, then tap Refresh.
+
+Copyright © 2026 MorpheusUK.
+Licensed under the GNU General Public License, version 3 only (GPL-3.0-only).
+Provided without warranty, to the extent permitted by applicable law. See the LICENSE file in the source repository for the full terms.

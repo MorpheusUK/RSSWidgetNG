@@ -8,6 +8,7 @@
     <string name="widget_title_label">Widget title</string>
     <string name="widget_title_value">Widget title · %1$s</string>
     <string name="version_footer">Version %1$s</string>
+    <string name="website_footer">Website: <a href="https://github.com/MorpheusUK/RSSWidgetNG">https://github.com/MorpheusUK/RSSWidgetNG</a></string>
     <string name="copyright_footer">© 2026 MorpheusUK. All Rights Reserved.</string>
     <string name="diagnostic_log">Diagnostic log</string>
     <string name="share_diagnostics">Share diagnostic log</string>

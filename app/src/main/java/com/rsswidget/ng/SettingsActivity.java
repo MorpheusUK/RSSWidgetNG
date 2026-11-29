@@ -137,6 +137,9 @@ public final class SettingsActivity extends Activity {
 
         TextView version = text(getString(R.string.version_footer, BuildConfig.VERSION_NAME), 14);
         version.setPadding(0, dp(24), 0, dp(4));
+        TextView website = text(getString(R.string.website_footer), 14);
+        website.setText(getText(R.string.website_footer));
+        website.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
         text(getString(R.string.copyright_footer), 14);
     }
 
