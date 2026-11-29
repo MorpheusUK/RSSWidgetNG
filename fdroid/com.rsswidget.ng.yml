@@ -1,5 +1,5 @@
 # Draft for submission to fdroiddata/metadata/com.rsswidget.ng.yml.
-# Confirm the v2.2 tag points to the intended source before submitting.
+# Version 2.2 pinned to the commit referenced by v2.2.
 Categories:
   - Internet
 License: GPL-3.0-only
@@ -15,7 +15,7 @@ Repo: https://github.com/MorpheusUK/RSSWidgetNG.git
 Builds:
   - versionName: '2.2'
     versionCode: 13
-    commit: v2.2
+    commit: 07ad890f834f7371e9d5d6b4c2b627d83dcecdf3
     subdir: app
     gradle:
       - yes
